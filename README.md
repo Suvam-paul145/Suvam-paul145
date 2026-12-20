@@ -12,13 +12,11 @@ As a project mentor at **Apertre 3.0**, I reviewed pull requests, helped contrib
 
 <p align="left">
   <img src="profile/icons/c.svg" alt="C" width="48" height="48" />
-  <img src="profile/icons/cplusplus.svg" alt="C++" width="48" height="48" />
   <img src="profile/icons/python.svg" alt="Python" width="48" height="48" />
   <img src="profile/icons/javascript.svg" alt="JavaScript" width="48" height="48" />
   <img src="profile/icons/nodedotjs.svg" alt="Node.js" width="48" height="48" />
   <img src="profile/icons/express.svg" alt="Express" width="48" height="48" />
   <img src="profile/icons/mysql.svg" alt="MySQL" width="48" height="48" />
-  <img src="profile/icons/mongodb.svg" alt="MongoDB" width="48" height="48" />
   <img src="profile/icons/postgresql.svg" alt="PostgreSQL" width="48" height="48" />
   <img src="profile/icons/prisma.svg" alt="Prisma" width="48" height="48" />
   <img src="profile/icons/git.svg" alt="Git" width="48" height="48" />
@@ -26,9 +24,7 @@ As a project mentor at **Apertre 3.0**, I reviewed pull requests, helped contrib
   <img src="profile/icons/vercel.svg" alt="Vercel" width="48" height="48" />
   <img src="profile/icons/render.svg" alt="Render" width="48" height="48" />
   <img src="profile/icons/amazonaws.svg" alt="AWS" width="48" height="48" />
-  <img src="profile/icons/googlecloud.svg" alt="GCP" width="48" height="48" />
   <img src="profile/icons/visualstudiocode.svg" alt="VS Code" width="48" height="48" />
-  <img src="profile/icons/claude.svg" alt="Claude" width="48" height="48" />
 </p>
 
 
