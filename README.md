@@ -8,7 +8,7 @@
 
 As a project mentor at **Apertre 3.0**, I reviewed pull requests, helped contributors find suitable issues, and guided them through Git and project decisions.
 
-### Tools & direction
+### Tools & language
 
 <p align="left">
   <img src="profile/icons/c.svg" alt="C" width="48" height="48" />
@@ -29,5 +29,3 @@ As a project mentor at **Apertre 3.0**, I reviewed pull requests, helped contrib
 
 
 I prefer small systems I can understand, afford, and improve.
-
-[Portfolio source](https://github.com/Suvam-paul145/portfolio) · [LinkedIn](https://www.linkedin.com/in/suvam-paul-03222005az/) · [suvampersonal555@gmail.com](mailto:suvampaul145@gmail.com)
