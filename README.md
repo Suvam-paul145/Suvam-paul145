@@ -30,4 +30,4 @@ As a project mentor at **Apertre 3.0**, I reviewed pull requests, helped contrib
 
 I prefer small systems I can understand, afford, and improve.
 
-[Portfolio source](https://github.com/Suvam-paul145/portfolio) · [LinkedIn](https://www.linkedin.com/in/suvam-paul-03222005az/) · [Email](mailto:suvampaul145@gmail.com)
+[Portfolio source](https://github.com/Suvam-paul145/portfolio) · [LinkedIn](https://www.linkedin.com/in/suvam-paul-03222005az/) · [suvampersonal555@gmail.com](mailto:suvampaul145@gmail.com)
